@@ -121,17 +121,10 @@ section { padding: 70px 8%; }
   color: white;
   text-align: center;
 }
-.vehicle p {
-  max-width: 650px;
-  margin: 12px auto 25px;
-  color: #cbd2d8;
-}
-.vehicle img {
-  width: 100%;
-  max-width: 750px;
-  border-radius: 12px;
-  margin-top: 20px;
-}
+.<img
+  src="tavera.png"
+  alt="White Chevrolet Tavera - Vyas Tour & Travels"
+  style="width:100%;max-width:850px;border-radius:12px;">
 
 .trust { background: #fff; }
 .trust .card { border: 1px solid #eee; }
